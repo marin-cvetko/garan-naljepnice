@@ -1,1 +1,1 @@
-dir /s /b /o:gn >names.txt
+dir .. /s /b /o:gn > names.txt

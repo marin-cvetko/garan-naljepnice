@@ -6709,6 +6709,26 @@
       "folder": "Manhattan",
       "products": [
         {
+          "filename": "Nosac za Manhattan TV - 461405.jpg",
+          "model": "Nosac za Manhattan TV - 461405"
+        },
+        {
+          "filename": "Nosac za Manhattan TV - 462020.jpg",
+          "model": "Nosac za Manhattan TV - 462020"
+        },
+        {
+          "filename": "Nosac za Manhattan TV - 462280.jpg",
+          "model": "Nosac za Manhattan TV - 462280"
+        },
+        {
+          "filename": "Nosac za Manhattan TV - 462402.jpg",
+          "model": "Nosac za Manhattan TV - 462402"
+        },
+        {
+          "filename": "Nosac za Manhattan TV - 462433.jpg",
+          "model": "Nosac za Manhattan TV - 462433"
+        },
+        {
           "filename": "Citac Smart Kartica 102025.png",
           "model": "Citac Smart Kartica 102025"
         },
@@ -6721,10 +6741,6 @@
           "model": "Set Tipkovnica i Mis 178990"
         },
         {
-          "filename": "Mis Curve 179386.png",
-          "model": "Mis Curve 179386"
-        },
-        {
           "filename": "Termalna pasta 1,5G 701662.png",
           "model": "Termalna pasta 1,5G 701662"
         }
@@ -6733,7 +6749,7 @@
     {
       "name": "REMINGTON",
       "folder": "REMINGTON",
-        "products": [
+      "products": [
         {
           "filename": "AC5860 EU DR 9330241.png",
           "model": "AC5860 EU DR 9330241"
@@ -7462,7 +7478,7 @@
           "filename": "XR8000 EU RS 9329827.png",
           "model": "XR8000 EU RS 9329827"
         }
-  ]
+      ]
     },
     {
       "name": "WHITE SHARK",
